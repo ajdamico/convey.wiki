@@ -24,12 +24,39 @@
 ## `svypoormed`
 * actual income below the threshold
 
+
+
+## `svygpg`
+
+
+
+## `svygini`
+
+
 ## `svyfgt`
 * used widely because of ease of understanding / interpretation
 * allows an arbitrary poverty threshold
 * incorporates intensity and inequality among the poor
 
 ❌ no component that allows for time to exit poverty
+
+## `svyfgtdec`
+
+
+## `svygei`
+
+## `svygeidec`
+
+## `svyjdiv`
+
+## `svyjdivdec`
+
+
+## `svylorenz`
+
+
+## `svyzenga`
+
 
 
 ## `svywatts`
@@ -38,4 +65,12 @@
 * sensitive to inequality among the poor
 
 ❌ not defined for individuals with zero income
+
+## `svywattsdec`
+
+
+## `svyatk`
+
+
+## `svyrich`
 
