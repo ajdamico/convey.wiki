@@ -100,7 +100,7 @@
 ❌
 
 
-## `svyfgt`
+## `svyfgt` & `svyfgtdec`
 
 ✔️ used widely because of ease of understanding / interpretation
 
@@ -114,7 +114,8 @@
 
 ❌
 
-## `svyfgtdec`
+
+## `svygei` & `svygeidec`
 
 ✔️
 
@@ -128,7 +129,7 @@
 
 ❌
 
-## `svygei`
+## `svyjdiv` & `svyjdivdec`
 
 ✔️
 
@@ -142,47 +143,6 @@
 
 ❌
 
-## `svygeidec`
-
-✔️
-
-✔️
-
-✔️
-
-❌
-
-❌
-
-❌
-
-## `svyjdiv`
-
-✔️
-
-✔️
-
-✔️
-
-❌
-
-❌
-
-❌
-
-## `svyjdivdec`
-
-✔️
-
-✔️
-
-✔️
-
-❌
-
-❌
-
-❌
 
 ## `svylorenz`
 
@@ -212,7 +172,7 @@
 
 ❌
 
-## `svywatts`
+## `svywatts` & `svywattsdec`
 
 ✔️ time to exit poverty interpretation: watts score divided by a growth rate
 
@@ -226,19 +186,6 @@
 
 ❌
 
-## `svywattsdec`
-
-✔️
-
-✔️
-
-✔️
-
-❌
-
-❌
-
-❌
 
 ## `svyatk`
 
