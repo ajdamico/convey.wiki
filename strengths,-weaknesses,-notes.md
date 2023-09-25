@@ -24,7 +24,7 @@
 
 ❌ does not account for the intensity or inequality among the poor
 
-❌ 
+❌ not very common outside of the EU
 
 ❌
 
@@ -38,7 +38,7 @@
 
 ❌ solely a measure of medians and does not fully account for the income distribution
 
-❌
+❌ not very common outside of the EU
 
 ❌
 
@@ -50,7 +50,7 @@
 
 ✔️
 
-❌ not very common outside the EU
+❌ not very common outside of the EU
 
 ❌
 
@@ -60,7 +60,7 @@
 
 ✔️ median income among those below the threshold
 
-✔️
+✔️ useful for understanding the depth of poverty
 
 ✔️
 
@@ -81,7 +81,7 @@
 
 ❌ not an inequality measure in the Pigou-Dalton Principle sense
 
-❌ ignores inequality among men and women
+❌ ignores within-inequality among men and among women
 
 ❌ binary gender only
 
@@ -95,7 +95,7 @@
 
 ✔️ allows for zero incomes 
 
-❌ no easy direct interpretation
+❌ hard to interpret without a graphical device
 
 ❌
 
@@ -121,32 +121,31 @@
 
 ## `svygei` & `svygeidec`
 
-✔️
+✔️ flexible inequality-aversion parameter -- varying its epsilon parameter can highlight the effect of inequality in different parts of the income distribution
 
-✔️
+✔️ can be group-decomposed into within-inequality and between-inequality
 
-✔️
+✔️ this parameter can also be (somewhat) tuned to be less affected by outlier
 
-❌
+❌ does not handle zero or negative incomes
 
-❌
+❌ hard to interpret
 
 ❌
 
 ## `svyjdiv` & `svyjdivdec`
 
-✔️
+✔️ can be interpreted in terms of GEI indices
 
-✔️
+✔️ can be group-decomposed into within-inequality and between-inequality
 
-✔️
+✔️ does not need to (explicitly) choose inequality aversion parameters
 
-❌
+❌ does not handle zero or negative incomes
 
-❌
+❌ hard to interpret
 
-❌
-
+❌ the decomposition interpretation is not exactly the same as the GEI, but very similar
 
 ## `svylorenz`
 
@@ -160,7 +159,7 @@
 
 ❌ testing Lorenz dominance is difficult
 
-❌
+❌ can hide inequality in the top or bottom
 
 ❌
 
@@ -197,29 +196,30 @@
 
 ## `svyatk`
 
-✔️
+✔️ is defined in terms of an interpretable utility function
 
-✔️
+✔️ has a direct (but non-linear) relationship to GEI measures
 
-✔️
+✔️ has an interpretable inequality aversion parameter
 
-❌
+❌ does not handle zeroes or negative incomes
 
-❌
+❌ (generally) not decomposable into within and between inequality components (usually requires a third component)
 
-❌
-
+❌ not very common
 
 ## `svyrich`
 
-✔️
+✔️ focuses on the top -- i.e., the "rich"
 
-✔️
+✔️ can have an inequality or polarization interpretation
 
-✔️
+✔️ interesting complementary approach to income inequality or polarization 
 
-❌
+❌ hard to interpret as parameters change
 
-❌
+❌ convex richness measures are severely affected by outliers, unreliable for inference
 
-❌
+❌ requires a richness line defition
+
+❌ hardly ever used
