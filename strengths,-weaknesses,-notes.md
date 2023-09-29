@@ -204,7 +204,7 @@
 
 ❌ does not handle zeroes or negative incomes
 
-❌ (generally) not decomposable into within and between inequality components (usually requires a third component)
+❌ the decomposition interpretation is not exactly the same as the GEI, but very similar (not implemented, though)
 
 ❌ not very common
 
