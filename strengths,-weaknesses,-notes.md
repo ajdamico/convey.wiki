@@ -198,7 +198,7 @@
 
 ✔️ is defined in terms of an interpretable utility function
 
-✔️ has a direct (but non-linear) relationship to GEI measures
+✔️ atk( ppsilon = 1 ) has a direct (but non-linear) relationship to gei( epsilon = 0 )
 
 ✔️ has an interpretable inequality aversion parameter
 
