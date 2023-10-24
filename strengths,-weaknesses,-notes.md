@@ -12,7 +12,7 @@
 
 ❌ does not account for the intensity/severity of poverty
 
-❌ not really a poverty measure, but an estimated poverty threshold/povertyline
+❌ not really a poverty measure, but an estimated poverty threshold/poverty line
 
 ## `svyarpr`
 
@@ -26,33 +26,39 @@
 
 ❌ not very common outside of the EU
 
-❌
+❌ just another name for the `svyfgt( g = 0 , thresh = "relq" )`
 
 ## `svyrmir`
 
 ✔️ mainly useful for studies of the income of the elderly following EU definitions
 
-✔️
+✔️ a ratio of medians
 
-✔️
+✔️ less sensitive to outliers
 
 ❌ solely a measure of medians and does not fully account for the income distribution
 
 ❌ not very common outside of the EU
 
-❌
+❌ hard to interpret
+
+❌ not (necessarily) a dependency measure
+
+❌ not an inequality measure (fails the Pigou-Dalton principle)
+
+❌ not (exactly) a poverty measure (fails the poverty-focus axiom)
 
 ## `svyrmpg`
 
 ✔️ how poor are those below the ARPT?
 
-✔️ relative median poverty gap (RMPG) expressed as a percentage of the threshold
+✔️ median poverty gap expressed as a percentage of the threshold
 
-✔️
+✔️ useful for understanding the depth of poverty
 
-❌ not very common outside of the EU
+❌ not common outside of the EU
 
-❌
+❌ not immediately interpretable in terms of income
 
 ❌
 
@@ -62,22 +68,21 @@
 
 ✔️ useful for understanding the depth of poverty
 
-✔️
+✔️ related to the RMPG
 
 ❌ not very common outside the EU
 
-❌ 
+❌ not immediately interpretable in terms of the poverty gap
 
 ❌
-
 
 ## `svygpg`
 
 ✔️ easy to understand
 
-✔️
+✔️ the difference of men and women average wages expressed as a fraction of average men wages
 
-✔️
+✔️ alternatively: the average women wage is $(1 - GPG) \times$ average men wage
 
 ❌ not an inequality measure in the Pigou-Dalton Principle sense
 
@@ -97,10 +102,9 @@
 
 ❌ hard to interpret without a graphical device
 
-❌
+❌ more sensitive to outliers (when compared to `svyzenga`)
 
 ❌
-
 
 ## `svyfgt` & `svyfgtdec`
 
@@ -112,12 +116,11 @@
 
 ✔️ when `g >= 2`, measure can be decomposed in interpretable measures of extension, intensity and inequality in poverty
 
-❌ no component that allows for time to exit poverty
+❌ scales are dependent on `g`
 
 ❌ becomes increasingly difficult to interpret as `g` parameter grows
 
-❌
-
+❌ no component that allows for time to exit poverty, unlike the watts index
 
 ## `svygei` & `svygeidec`
 
@@ -125,13 +128,13 @@
 
 ✔️ can be group-decomposed into within-inequality and between-inequality
 
-✔️ this parameter can also be (somewhat) tuned to be less affected by outlier
+✔️ this parameter can also be (somewhat) tuned to be less affected by outliers
 
 ❌ does not handle zero or negative incomes
 
 ❌ hard to interpret
 
-❌
+❌ can be very sensitive to outliers
 
 ## `svyjdiv` & `svyjdivdec`
 
@@ -161,7 +164,7 @@
 
 ❌ can hide inequality in the top or bottom
 
-❌
+❌ cannot be summarised into a single number
 
 ## `svyzenga`
 
@@ -171,7 +174,7 @@
 
 ✔️ not extremely sensitive to top incomes
 
-✔️ can be indirectly interpreted using a transformation of the Lorenz curve
+✔️ can be interpreted using (a transformation of) the Lorenz curve
 
 ❌ very uncommon
 
@@ -187,18 +190,17 @@
 
 ✔️ can be decomposed into interpretable measures
 
-❌ not defined for individuals with zero income
+❌ not defined for individuals with zero or negative incomes
 
 ❌ interpretation is not very straightforward
 
 ❌ less common than the FGT measures nowadays
 
-
 ## `svyatk`
 
 ✔️ is defined in terms of an interpretable utility function
 
-✔️ atk( epsilon = 1 ) has a direct (but non-linear) relationship to gei( epsilon = 0 )
+✔️ has a direct (but non-linear) relationship to `svygei`
 
 ✔️ has an interpretable inequality aversion parameter
 
