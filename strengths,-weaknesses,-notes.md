@@ -104,7 +104,10 @@
 
 ❌ more sensitive to outliers (when compared to `svyzenga`)
 
-❌
+❌ 
+https://pubmed.ncbi.nlm.nih.gov/26292521/
+
+https://www.jstor.org/stable/2142862
 
 ## `svyfgt` & `svyfgtdec`
 
