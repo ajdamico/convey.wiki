@@ -132,6 +132,9 @@ This hands-on course will begin with a powerpoint-free discussion of the motivat
 
 _Paragraph highlighting instructor’s background and experience with subject. DO NOT include resumes and/or curriculum vitae._
 
+Guilherme A. Pinheiro Jacob is currently a PhD candidate at the National School of Statistical Sciences (ENCE/IBGE) in Rio de Janeiro, Brazil.  He studied for a B.Sc in Economics at the Federal University of Amazonas in Manaus, Brazil, and completed a MSc. in “Population, Territory and Public Statistics”  at ENCE/IBGE.  He was also Leslie Kish Fellow at the University of Michigan’s 2020 Sampling Program for Survey Statisticians.
+
+
 Anthony Damico is an Independent Consultant who conducts data analysis for health care policy research. He has published in peer-reviewed policy and methods journals using the R, SAS, Stata, and SUDAAN statistical programming languages.  Prior to becoming an independent consultant, he was with the Kaiser Family Foundation in Washington, D.C.  Anthony holds a Bachelor’s degree in Mathematics from Oberlin College and a Masters in Health Policy from Johns Hopkins University.
 
 
